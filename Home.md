@@ -1,4 +1,10 @@
-Welcome to the ShuttleCat wiki!
-
 # Why Wiki
-ShuttleCat Wiki is to draw the roadmap about how ShuttleCat 2.X build and managed.  
+ShuttleCat Wiki is to draw the roadmap about how ShuttleCat 2.X build and managed. The wiki is also to notify how ShuttleCat should be and where to improve.
+
+# What is exactly in wiki
+The wiki contains 3 main sections, where describe how ShuttleCat manage user, admin and server. 
+* User Management
+* Admin Management
+* Server Management
+Also, the wiki contains an additional section, which is a test about how ShuttleCat is now, How it should be improved.
+* Evaluation
