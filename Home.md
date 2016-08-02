@@ -5,8 +5,8 @@ To view ShuttleCat, see **[HERE](http://shuttle.cat)**
 # What is exactly in wiki
 The wiki contains 3 main sections, where describe how ShuttleCat manage user, admin and server. 
 * **[User Management](https://github.com/Shuttlecat/ShuttleCat/wiki/User-Managemant)**
-* **Admin Management**
-* **Server Management**
+* **[Admin Management](https://github.com/Shuttlecat/ShuttleCat/wiki/Admin-Managemant)**
+* **[Server Management](https://github.com/Shuttlecat/ShuttleCat/wiki/Server-Managemant)**
 
 Also, the wiki contains an additional section, which is a test about how ShuttleCat is now, How it should be improved.
-* **Evaluation**
+* **[Evaluation](https://github.com/Shuttlecat/ShuttleCat/wiki/Evaluation)**
