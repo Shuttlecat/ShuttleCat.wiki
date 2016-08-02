@@ -7,5 +7,6 @@ The wiki contains 3 main sections, where describe how ShuttleCat manage user, ad
 * **[User Management](https://github.com/Shuttlecat/ShuttleCat/wiki/User-Managemant)**
 * **Admin Management**
 * **Server Management**
+
 Also, the wiki contains an additional section, which is a test about how ShuttleCat is now, How it should be improved.
 * **Evaluation**
